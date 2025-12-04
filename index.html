@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Unsplash Image Search</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Unsplash Image Search</h1>
+  </header>
+
+  <main>
+    <section class="controls">
+      <form id="search-form">
+        <label for="search-input">Search photos:</label>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Type here... e.g. cars, messi"
+          autocomplete="off"
+        />
+
+        <label for="method-select">Request method:</label>
+        <select id="method-select">
+          <option value="xhr">XMLHttpRequest (XHR)</option>
+          <option value="fetch">Fetch + Promises</option>
+          <option value="async-await">Fetch + Async/Await</option>
+        </select>
+
+        <button type="submit" id="search-btn">Search</button>
+      </form>
+    </section>
+
+    <section id="status"></section>
+
+    <section id="results" class="results-grid">
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
